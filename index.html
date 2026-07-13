@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NETRA — Smart CCTV & Computer Vision for Thai Roads</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanlines"></div>
+
+<header>
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M4 20 C10 10, 30 10, 36 20 C30 30, 10 30, 4 20 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="20" cy="20" r="6" fill="currentColor"/>
+    </svg>
+    <div class="word">NETRA<span>.ai</span></div>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#vision">Computer Vision</a></li>
+      <li><a href="#consult">Traffic Consult AI</a></li>
+      <li><a href="#network">Network</a></li>
+      <li><a href="#deployments">Deployments</a></li>
+    </ul>
+  </nav>
+  <a href="#contact" class="btn btn-solid">Request a demo</a>
+</header>
+
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse-dot"></span>Live monitoring network — Bangkok Metropolitan Region</div>
+    <h1>See every intersection.<br>Understand every movement.</h1>
+    <p class="lede">NETRA fuses a citywide CCTV network with computer vision and a Thai-language traffic consult assistant — turning raw footage into vehicle counts, incident alerts, and plain-language answers for control room operators.</p>
+    <div class="cta-row">
+      <a href="#vision" class="btn btn-solid">See the platform →</a>
+      <a href="#consult" class="btn btn-outline">Talk to Traffic Consult AI</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong id="stat-cameras">0</strong><span>cameras networked</span></div>
+      <div><strong id="stat-incidents">0</strong><span>incidents flagged today</span></div>
+      <div><strong id="stat-latency">0.0s</strong><span>average detection latency</span></div>
+    </div>
+  </div>
+
+  <div class="wall" id="camera-wall">
+    <!-- camera panels injected by script.js -->
+  </div>
+</section>
+
+<section id="vision">
+  <div class="section-head">
+    <div class="eyebrow">Computer vision</div>
+    <h2>One feed, four kinds of understanding</h2>
+    <p>Every camera on the network runs the same detection pipeline — counting, classifying, and flagging what it sees, in real time.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="card-icon">▣</div>
+      <h3>Vehicle & plate recognition</h3>
+      <p>Classifies cars, motorcycles, trucks, and buses per lane, with plate capture at controlled checkpoints for enforcement review.</p>
+    </article>
+    <article class="card">
+      <div class="card-icon">◎</div>
+      <h3>Pedestrian & crowd density</h3>
+      <p>Tracks footfall at crossings and transit exits, surfacing crowding before it becomes a safety issue.</p>
+    </article>
+    <article class="card">
+      <div class="card-icon">▲</div>
+      <h3>Incident & accident detection</h3>
+      <p>Flags stalled vehicles, debris, and collisions within seconds, routing an alert straight to the nearest control room operator.</p>
+    </article>
+    <article class="card">
+      <div class="card-icon">⬈</div>
+      <h3>Wrong-way & speed violations</h3>
+      <p>Watches for contraflow movement and speed thresholds on expressway segments, logging violations with timestamped clips.</p>
+    </article>
+  </div>
+</section>
+
+<section id="consult" class="consult">
+  <div class="section-head">
+    <div class="eyebrow">ผู้ช่วยจราจร AI ภาษาไทย</div>
+    <h2>Traffic Consult AI</h2>
+    <p>A Thai-language assistant for control room staff — ask about a route or an intersection in plain Thai, get an answer grounded in what the cameras are seeing.</p>
+  </div>
+
+  <div class="chat-panel">
+    <div class="chat-head">
+      <span class="pulse-dot small"></span>
+      Traffic Consult AI
+      <span class="chat-tag">concept preview — not connected to a live model</span>
+    </div>
+    <div class="chat-body" id="chat-body"></div>
+  </div>
+</section>
+
+<section id="network" class="network">
+  <div class="section-head light">
+    <div class="eyebrow">Network status</div>
+    <h2>Control room, at a glance</h2>
+    <p>A snapshot of what the network is reporting right now.</p>
+  </div>
+  <div class="dashboard">
+    <div class="dash-panel">
+      <h3>Incidents by type — last 24h</h3>
+      <div class="bars" id="incident-bars"></div>
+    </div>
+    <div class="dash-panel">
+      <h3>Camera health</h3>
+      <div class="health-grid" id="health-grid"></div>
+      <div class="health-legend">
+        <span><i class="sw sw-ok"></i>Online</span>
+        <span><i class="sw sw-warn"></i>Degraded signal</span>
+        <span><i class="sw sw-off"></i>Offline</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="deployments">
+  <div class="section-head">
+    <div class="eyebrow">Deployments</div>
+    <h2>Where the network runs</h2>
+    <p>Sample corridors currently networked under the NETRA platform.</p>
+  </div>
+  <div class="deploy-grid">
+    <article class="deploy-card">
+      <div class="deploy-id">CORRIDOR / 01</div>
+      <h3>Sukhumvit Road</h3>
+      <p>42 intersections, Asoke to On Nut. Focus: pedestrian crossing safety and bus-lane compliance.</p>
+      <div class="deploy-meta"><span>42 cameras</span><span>Since 2023</span></div>
+    </article>
+    <article class="deploy-card">
+      <div class="deploy-id">CORRIDOR / 02</div>
+      <h3>Bangkok Ring Road</h3>
+      <p>Outer ring expressway monitoring for stalled vehicles, debris, and wrong-way entries.</p>
+      <div class="deploy-meta"><span>67 cameras</span><span>Since 2022</span></div>
+    </article>
+    <article class="deploy-card">
+      <div class="deploy-id">CORRIDOR / 03</div>
+      <h3>Rama IX – Asoke Interchange</h3>
+      <p>High-density interchange with real-time queue length estimation feeding signal timing.</p>
+      <div class="deploy-meta"><span>18 cameras</span><span>Since 2024</span></div>
+    </article>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="foot-grid">
+    <div>
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M4 20 C10 10, 30 10, 36 20 C30 30, 10 30, 4 20 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="6" fill="currentColor"/>
+        </svg>
+        <div class="word">NETRA<span>.ai</span></div>
+      </div>
+      <p>Smart CCTV and computer vision infrastructure for Thai road networks, paired with a Thai-language traffic consult assistant for control room teams.</p>
+    </div>
+    <div>
+      <h3>Platform</h3>
+      <ul>
+        <li><a href="#vision">Computer Vision</a></li>
+        <li><a href="#consult">Traffic Consult AI</a></li>
+        <li><a href="#network">Network Status</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Organization</h3>
+      <ul>
+        <li><a href="#deployments">Deployments</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fine">
+    <span>© 2026 NETRA.AI — CONCEPT SITE FOR DEMONSTRATION PURPOSES ONLY</span>
+    <span>ระบบภาพจำลอง · NO LIVE AI MODEL CONNECTED</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
