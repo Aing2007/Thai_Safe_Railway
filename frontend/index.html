@@ -1,105 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thai_Safe_Railway</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600;700&family=Kanit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thai_Safe_Railway</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600;700&family=Kanit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div class="scanlines"></div>
+  <div class="scanlines"></div>
 
-<header>
-  <div class="brand">
-    <svg class="mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/>
-      <path d="M4 20 C10 10, 30 10, 36 20 C30 30, 10 30, 4 20 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
-      <circle cx="20" cy="20" r="6" fill="currentColor"/>
-    </svg>
-    <div class="word">Thai_<span>Safe_Railway</span></div>
-  </div>
-  <nav>
-    <ul>
-      <li><a href="#vision">กล้อง CCTV</a></li>
-      <li><a href="#consult">ผู้ช่วย AI</a></li>
-    </ul>
-  </nav>
-  
-</header>
-
-<section class="hero">
-  <div class="section-head">
-    <h1><br>Thai_Safe_Railway</h1>
-    <h1>ระบบดูแลความปลอดภัยบริเวณทางรถไฟแบบครบวงจร</h1>
-    <p class="lede">Thai_Safe_Railway ช่วยติดตามสถานการณ์บริเวณทางรถไฟ ตรวจจับจุดเสี่ยง และให้คำแนะนำที่เข้าใจง่ายสำหรับเจ้าหน้าที่และผู้ดูแลระบบ</p>
-    <div class="cta-row">
-      <a href="#vision" class="btn btn-outline" style="font-size: 1.05rem;">ดูระบบกล้อง CCTV</a>
-      <a href="#consult" class="btn btn-outline" style="font-size: 1.05rem;">คุยกับน้องจร</a>
+  <header>
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.5" />
+        <path d="M4 20 C10 10, 30 10, 36 20 C30 30, 10 30, 4 20 Z" fill="none" stroke="currentColor"
+          stroke-width="1.5" />
+        <circle cx="20" cy="20" r="6" fill="currentColor" />
+      </svg>
+      <div class="word">Thai_<span>Safe_Railway</span></div>
     </div>
-    <!--<div class="hero-stats">
+    <nav>
+      <ul>
+        <li><a href="#vision">กล้อง CCTV</a></li>
+        <li><a href="#consult">ผู้ช่วย AI</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <section class="hero">
+    <div class="section-head">
+      <h1><br>Thai_Safe_Railway</h1>
+      <h1>ระบบดูแลความปลอดภัยบริเวณทางรถไฟแบบครบวงจร</h1>
+      <p class="lede">Thai_Safe_Railway ช่วยติดตามสถานการณ์บริเวณทางรถไฟ ตรวจจับจุดเสี่ยง
+        และให้คำแนะนำที่เข้าใจง่ายสำหรับเจ้าหน้าที่และผู้ดูแลระบบ</p>
+      <div class="cta-row">
+        <a href="#vision" class="btn btn-outline" style="font-size: 1.05rem;">ดูระบบกล้อง CCTV</a>
+        <a href="#consult" class="btn btn-outline" style="font-size: 1.05rem;">คุยกับน้องจร</a>
+      </div>
+      <!--<div class="hero-stats">
       <div><strong id="stat-cameras">0</strong><span>cameras networked</span></div>
       <div><strong id="stat-incidents">0</strong><span>incidents flagged today</span></div>
       <div><strong id="stat-latency">0.0s</strong><span>average detection latency</span></div>
     </div>-->
-  </div>
-
-  <div class="wall" id="camera-wall">
-    <!-- camera panels injected by script.js -->
-  </div>
-</section>
-
-<section id="vision">
-  <div class="section-head">
-    <div class="eyebrow">กล้อง CCTV อัจฉริยะ</div>
-    <h2>ตรวจจับจุดเสี่ยงบริเวณทางรถไฟแบบเรียลไทม์</h2>
-    <p>ระบบช่วยสังเกตพฤติกรรมการจราจรและเหตุการณ์ที่อาจก่อให้เกิดอันตราย เพื่อให้เจ้าหน้าที่รับรู้สถานการณ์ได้เร็วขึ้น</p>
-  </div>
-  <div class="cards_2">
-    <article class="card">
-      <div class="card-icon">◎</div>
-      <h3>ตรวจจับการข้ามทางรถไฟโดยผิดกฎหมาย</h3>
-      <p>ช่วยเฝ้าระวังการข้ามทางรถไฟในจุดเสี่ยงและแจ้งเตือนเมื่อพบพฤติกรรมที่ไม่ปลอดภัย</p>
-    </article>
-    <article class="card">
-      <div class="card-icon">▣</div>
-      <h3>ตรวจจับยานพาหนะและรถไฟด้วย AI</h3>
-      <p>ระบบแยกประเภทยานพาหนะและรถไฟ เพื่อช่วยติดตามสถานการณ์ในบริเวณทางรถไฟได้อย่างต่อเนื่อง</p>
-    </article>
-  </div>
-</section>
-
-<section id="consult" class="consult">
-  <div class="section-head">
-    <div class="eyebrow">น้องจร</div>
-    <h2>ผู้ช่วย AI สำหรับการจราจร</h2>
-    <p>ถามคำถามด้วยภาษาไทยง่าย ๆ แล้วรับคำตอบที่ช่วยวางแผนหรือประเมินสถานการณ์ในบริเวณที่สนใจ</p>
-  </div>
-  <div class="cards_2">
-    <article class="card2">
-      <div class="card-icon" style="background: var(--cyan);">◎</div>
-      <h3>ตอบคำถามเกี่ยวกับเส้นทางและจุดเสี่ยง</h3>
-      <p>ช่วยให้เจ้าหน้าที่เข้าใจสถานการณ์ในพื้นที่ได้รวดเร็วขึ้นจากข้อมูลที่ระบบตรวจจับได้</p>
-    </article>
-    <article class="card2">
-      <div class="card-icon">▣</div>
-      <h3>วิเคราะห์สถานการณ์จากภาพกล้องแบบเรียลไทม์</h3>
-      <p>เชื่อมข้อมูลจากกล้อง CCTV เข้ากับคำแนะนำที่อ่านง่ายและนำไปใช้ได้ทันที</p>
-    </article>
-  </div>
-  <div class="chat-panel">
-    <div class="chat-head">
-      <span class="pulse-dot small"></span>
-      ผู้ช่วย AI จราจร
-      <span class="chat-tag">ตัวอย่างระบบแบบจำลอง</span>
     </div>
-    <div class="chat-body" id="chat-body"></div>
-  </div>
-</section>
 
-<!--<section id="network" class="network">
+    <div class="wall" id="camera-wall">
+      <video id="hero-video" class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="auto">
+        <source src="../assets/Video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </section>
+
+  <section id="vision">
+    <div class="section-head">
+      <div class="eyebrow">กล้อง CCTV อัจฉริยะ</div>
+      <h2>ตรวจจับจุดเสี่ยงบริเวณทางรถไฟแบบเรียลไทม์</h2>
+      <p>ระบบช่วยสังเกตพฤติกรรมการจราจรและเหตุการณ์ที่อาจก่อให้เกิดอันตราย เพื่อให้เจ้าหน้าที่รับรู้สถานการณ์ได้เร็วขึ้น
+      </p>
+    </div>
+    <div class="cards_2">
+      <article class="card">
+        <div class="card-icon">◎</div>
+        <h3>ตรวจจับการข้ามทางรถไฟโดยผิดกฎหมาย</h3>
+        <p>ช่วยเฝ้าระวังการข้ามทางรถไฟในจุดเสี่ยงและแจ้งเตือนเมื่อพบพฤติกรรมที่ไม่ปลอดภัย</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">▣</div>
+        <h3>ตรวจจับยานพาหนะและรถไฟด้วย AI</h3>
+        <p>ระบบแยกประเภทยานพาหนะและรถไฟ เพื่อช่วยติดตามสถานการณ์ในบริเวณทางรถไฟได้อย่างต่อเนื่อง</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="consult" class="consult">
+    <div class="section-head">
+      <div class="eyebrow">น้องจร</div>
+      <h2>ผู้ช่วย AI สำหรับการจราจร</h2>
+      <p>ถามคำถามด้วยภาษาไทยง่าย ๆ แล้วรับคำตอบที่ช่วยวางแผนหรือประเมินสถานการณ์ในบริเวณที่สนใจ</p>
+    </div>
+    <div class="cards_2">
+      <article class="card2">
+        <div class="card-icon" style="background: var(--cyan);">◎</div>
+        <h3>ตอบคำถามเกี่ยวกับเส้นทางและจุดเสี่ยง</h3>
+        <p>ช่วยให้เจ้าหน้าที่เข้าใจสถานการณ์ในพื้นที่ได้รวดเร็วขึ้นจากข้อมูลที่ระบบตรวจจับได้</p>
+      </article>
+      <article class="card2">
+        <div class="card-icon">▣</div>
+        <h3>วิเคราะห์สถานการณ์จากภาพกล้องแบบเรียลไทม์</h3>
+        <p>เชื่อมข้อมูลจากกล้อง CCTV เข้ากับคำแนะนำที่อ่านง่ายและนำไปใช้ได้ทันที</p>
+      </article>
+    </div>
+    <div class="chat-panel">
+      <div class="chat-head">
+        <span class="pulse-dot small"></span>
+        ผู้ช่วย AI จราจร
+        <span class="chat-tag">ตัวอย่างระบบแบบจำลอง</span>
+      </div>
+      <div class="chat-body" id="chat-body"></div>
+    </div>
+  </section>
+
+  <!--<section id="network" class="network">
   <div class="section-head light">
     <div class="eyebrow">Network status</div>
     <h2>Control room, at a glance</h2>
@@ -150,42 +160,89 @@
   </div>
 </section>-->
 
-<footer id="contact">
-  <div class="foot-grid">
-    <div>
-      <div class="brand">
-        <svg class="mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/>
-          <path d="M4 20 C10 10, 30 10, 36 20 C30 30, 10 30, 4 20 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
-          <circle cx="20" cy="20" r="6" fill="currentColor"/>
-        </svg>
-        <div class="word">Thai_<span>Safe_Railway</span></div>
-      </div>
-      <p>ระบบช่วยสังเกตและวิเคราะห์สถานการณ์บริเวณทางรถไฟด้วยภาษาไทยที่เข้าใจง่าย เพื่อให้การรับรู้เหตุการณ์เป็นไปอย่างรวดเร็วและปลอดภัย</p>
-    </div>
-    <div>
-      <h3>แพลตฟอร์ม</h3>
-      <ul>
-        <li><a href="#vision">กล้อง CCTV อัจฉริยะ</a></li>
-        <li><a href="#consult">ผู้ช่วย AI จราจร</a></li>
-        <li><a href="#">สถานะระบบ</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3>ข้อมูลเพิ่มเติม</h3>
-      <ul>
-        <li><a href="#">โครงการและการใช้งาน</a></li>
-        <li><a href="#">ติดต่อเรา</a></li>
-        <li><a href="#">คำถามที่พบบ่อย</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="fine">
-    <span>© 2026 Thai_Safe_Railway — เว็บไซต์ตัวอย่างสำหรับการนำเสนอ</span>
-    <span>ระบบจำลอง · ไม่มีโมเดล AI ที่เชื่อมต่อแบบสด</span>
-  </div>
-</footer>
+  <footer id="contact">
+    <div class="foot-grid">
+      <div>
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <path d="M4 20 C10 10, 30 10, 36 20 C30 30, 10 30, 4 20 Z" fill="none" stroke="currentColor"
+              stroke-width="1.5" />
+            <circle cx="20" cy="20" r="6" fill="currentColor" />
+          </svg>
+          <div class="word">Thai_<span>Safe_Railway</span></div>
+        </div>
 
-<script src="script.js"></script>
+      </div>
+      <div>
+        <h3>แพลตฟอร์ม</h3>
+        <ul>
+          <li><a href="#vision">กล้อง CCTV อัจฉริยะ</a></li>
+          <li><a href="#consult">ผู้ช่วย AI จราจร (น้องจร)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>ติดต่อผู้พัฒนา</h3>
+        <ul class="contact-list">
+          <li>
+            <a href="https://github.com/Aing2007" class="contact-link" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 .5A12 12 0 0 0 8.21 23.04c.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.44-4.04-1.44-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.74.08-.74 1.21.09 1.84 1.25 1.84 1.25 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.31 1.24A11.5 11.5 0 0 1 12 6.8c1.02 0 2.05.14 3.01.41 2.29-1.56 3.3-1.24 3.3-1.24.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.62-2.81 5.65-5.49 5.95.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.28 0 .32.21.7.83.58A12 12 0 0 0 12 .5Z" />
+                </svg>
+              </span>
+              <span>GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/sutinxn_aing/?hl=en" class="contact-link" target="_blank"
+              rel="noopener noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5Zm5.25-3.25a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25Z" />
+                </svg>
+              </span>
+              <span>Instagram</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://web.facebook.com/aing.aing.265153" class="contact-link" target="_blank"
+              rel="noopener noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M13.5 22v-8.5h2.9l.4-3.3h-3.3V4.3c0-.95.27-1.6 1.64-1.6h1.76V.1c-.3-.04-1.35-.13-2.56-.13-2.53 0-4.26 1.54-4.26 4.37v2.44H7.2v3.3h2.88V22h3.42Z" />
+                </svg>
+              </span>
+              <span>Facebook</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:developer@example.com" class="contact-link contact-email">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11A2.5 2.5 0 0 1 19.5 20h-15A2.5 2.5 0 0 1 2 17.5v-11Zm2.2-.2.7.7L12 12.9l7.1-6.9.7-.7H4.2Zm15.3 2.3-7.2 7.1a1 1 0 0 1-1.4 0l-7.2-7.1v8.9c0 .55.45 1 1 1h14c.55 0 1-.45 1-1v-8.9Z" />
+                </svg>
+              </span>
+              <span class="contact-email-text">
+                <span>sutinansriviset@gmail.com</span>
+                <span>69011172@kmitl.ac.th</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <span>Thai_Safe_Railway — ผลงานประกอบการสมัคร SAIG Laboratory</span>
+      <span>จัดทำโดย นายสุธินันท์ ศรีวิเศษ</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
